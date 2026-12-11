@@ -14,7 +14,7 @@ resid_step1 <- observed - fitted_vals
 # Average residuals per site (since multiple lots per site)
 ## generate site IDs
 ## read in data
-mdf_scaled <- read.csv("data/mdf_scaled_July2026Update.csv") %>% 
+mdf_scaled <- read.csv("data/mdf_scaled_Dec2026Update.csv") %>% 
     mutate(n_sc = scale(n),
            mpd_sc = scale(MPD)) %>% 
     filter(correctedspeciesname != "Auriculella cerea")
