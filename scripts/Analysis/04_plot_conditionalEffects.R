@@ -1,7 +1,7 @@
 ###############################################################################
 # 04_plot_conditionalEffects.R
 #
-# Publication-quality conditional-effects figures + coefficient tables for the
+# Conditional-effects figures + coefficient tables for the
 # two-step hurdle-style brms models (step1 = P(monomorphic), step2 = P(dextral)
 # among polymorphic lots). Handles all 8 fitted models:
 #
@@ -13,8 +13,6 @@
 # Only predictors whose 95% posterior CI excludes zero are plotted. A
 # coefficient table (all fixed effects) is written per model plus a single
 # combined table across all models.
-#
-# Run from the project root (i.e. the directory containing brmsFittedModels/).
 ###############################################################################
 
 library(tidyverse)
@@ -25,8 +23,7 @@ library(brms)
 dir.create("figures/manuscript", recursive = TRUE, showWarnings = FALSE)
 dir.create("tables/manuscript",  recursive = TRUE, showWarnings = FALSE)
 
-# Pretty labels for predictors. Update `ratio_sc` / `n_sc` if the variable
-# names mean something different in your manuscript.
+# Pretty labels for predictors.
 label_map <- c(
     bio12_sc         = "Annual precipitation",
     elev_sc          = "Elevation",
@@ -35,9 +32,12 @@ label_map <- c(
     birdRichness_sc  = "Bird richness",
     shellDim_sc      = "Shell size",
     relativeMass_sc  = "Relative mass",
+    relativeRatio_sc = "Relative shape (H/W)",
     ratio_sc         = "Shell ratio",
     n_sc             = "Collection sample size"
 )
+
+pretty_lab <- function(v) unname(ifelse(v %in% names(label_map), label_map[v], v))
 
 # Control variables: never plotted in conditional-effects figures even when
 # their CIs exclude zero. They still appear in the coefficient tables.
@@ -79,7 +79,7 @@ make_ce_df <- function(fit, vars, prob = 0.95) {
     ce_df$predictor_lab <- factor(
         ce_df$predictor,
         levels = vars,
-        labels = label_map[vars]
+        labels = pretty_lab(vars)
     )
     ce_df
 }
@@ -88,7 +88,7 @@ make_ce_df <- function(fit, vars, prob = 0.95) {
 make_panel_df <- function(vars) {
     tibble(
         predictor     = vars,
-        predictor_lab = factor(label_map[vars], levels = label_map[vars]),
+        predictor_lab = factor(pretty_lab(vars), levels = pretty_lab(vars)),
         panel         = LETTERS[seq_along(vars)]
     )
 }
@@ -166,8 +166,7 @@ make_coef_table <- function(fit, out_csv, model_name, prob = 0.95) {
             Upper = all_of(hi_col)
         ) %>%
         mutate(
-            Term_label = ifelse(Term %in% names(label_map),
-                                label_map[Term], Term),
+            Term_label = pretty_lab(Term),
             Significant = (Lower > 0 & Upper > 0) | (Lower < 0 & Upper < 0),
             Model = model_name
         ) %>%

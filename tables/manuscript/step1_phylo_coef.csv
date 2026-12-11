@@ -1,10 +1,10 @@
 Model,Term,Term_label,Estimate,Est.Error,Lower,Upper,Significant
-Step 1 phylogenetic (snail richness),Intercept,Intercept,3.1251792095,0.6243422825024797,1.9312770000000004,4.405987499999999,TRUE
-Step 1 phylogenetic (snail richness),bio12_sc,Annual precipitation,0.74362750675,0.14883279731192778,0.4603006500000001,1.0428965000000001,TRUE
-Step 1 phylogenetic (snail richness),elev_sc,Elevation,0.6151385435,0.10509065190120558,0.4174173250000001,0.8247332000000002,TRUE
-Step 1 phylogenetic (snail richness),snailRichness_sc,Snail richness,-1.36943417125,0.1375338734077302,-1.6457505,-1.1086975,TRUE
-Step 1 phylogenetic (snail richness),birdRichness_sc,Bird richness,-0.15345152340335,0.09460786485795342,-0.34713665,0.028795057500000006,FALSE
-Step 1 phylogenetic (snail richness),shellDim_sc,Shell size,-1.541652733625,0.37144316429586655,-2.2634762499999996,-0.7840543499999998,TRUE
-Step 1 phylogenetic (snail richness),relativeMass_sc,Relative mass,-1.3517980864095,0.4678783880383221,-2.33736625,-0.4588920249999999,TRUE
-Step 1 phylogenetic (snail richness),relativeRatio_sc,relativeRatio_sc,0.73233573909175,0.5350452782015203,-0.3353205499999995,1.774683,FALSE
-Step 1 phylogenetic (snail richness),n_sc,Collection sample size,-0.76284153750000006,0.09560594222708846,-0.9533001249999999,-0.5810519749999999,TRUE
+Step 1 phylogenetic (snail richness),Intercept,Intercept,3.53780868425,0.5665583933876944,2.3578265,4.644877,TRUE
+Step 1 phylogenetic (snail richness),bio12_sc,Annual precipitation,0.3743415842275,0.1370794958428769,0.10554900000000005,0.651664875,TRUE
+Step 1 phylogenetic (snail richness),elev_sc,Elevation,0.15836942517675,0.10032983571471185,-0.031589442499999974,0.36342902499999996,FALSE
+Step 1 phylogenetic (snail richness),snailRichness_sc,Snail richness,-1.366312861,0.13226313456629935,-1.6290002499999998,-1.1179942500000002,TRUE
+Step 1 phylogenetic (snail richness),birdRichness_sc,Bird richness,-0.543040232,0.10168966853120416,-0.744701075,-0.344557525,TRUE
+Step 1 phylogenetic (snail richness),shellDim_sc,Shell size,-1.932664359,0.3605470739909575,-2.62753225,-1.2204542499999997,TRUE
+Step 1 phylogenetic (snail richness),relativeMass_sc,Relative mass,-1.199976274975,0.3885084624248665,-1.9802009999999997,-0.41355129999999996,TRUE
+Step 1 phylogenetic (snail richness),relativeRatio_sc,Relative shape (H/W),0.96445626694425,0.47876580713482153,0.03497333250000015,1.8954957500000003,TRUE
+Step 1 phylogenetic (snail richness),n_sc,Collection sample size,-0.6586965355,0.07538135623268932,-0.8078615000000001,-0.512935525,TRUE

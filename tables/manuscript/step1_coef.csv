@@ -6,5 +6,5 @@ Step 1 (snail richness),snailRichness_sc,Snail richness,-1.37193616,0.1366014158
 Step 1 (snail richness),birdRichness_sc,Bird richness,-0.54296219525,0.1060998621119093,-0.7573169249999999,-0.338117725,TRUE
 Step 1 (snail richness),shellDim_sc,Shell size,-1.5712060391,0.44455112056011115,-2.4082772500000003,-0.6594688249999999,TRUE
 Step 1 (snail richness),relativeMass_sc,Relative mass,-1.193661253975,0.4070366651169531,-2.0102605,-0.412375325,TRUE
-Step 1 (snail richness),relativeRatio_sc,relativeRatio_sc,0.880837448171375,0.4819543708400169,-0.08578598249999966,1.8091434999999998,FALSE
+Step 1 (snail richness),relativeRatio_sc,Relative shape (H/W),0.880837448171375,0.4819543708400169,-0.08578598249999966,1.8091434999999998,FALSE
 Step 1 (snail richness),n_sc,Collection sample size,-0.67063507125,0.07507367250968676,-0.8208152999999999,-0.530791375,TRUE

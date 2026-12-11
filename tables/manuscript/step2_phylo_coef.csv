@@ -1,9 +1,9 @@
 Model,Term,Term_label,Estimate,Est.Error,Lower,Upper,Significant
-Step 2 phylogenetic (snail richness),Intercept,Intercept,-0.062835855128,0.5990756339015622,-1.2373357499999997,1.1613137500000001,FALSE
-Step 2 phylogenetic (snail richness),bio12_sc,Annual precipitation,0.3754490195425,0.13143321734663568,0.122329825,0.6276811000000001,TRUE
-Step 2 phylogenetic (snail richness),elev_sc,Elevation,-0.111817040916375,0.06617274450787382,-0.23501305,0.018738392500000006,FALSE
-Step 2 phylogenetic (snail richness),snailRichness_sc,Snail richness,-0.2582996371205,0.1057724186580644,-0.471858875,-0.05377223499999995,TRUE
-Step 2 phylogenetic (snail richness),birdRichness_sc,Bird richness,-0.021293342238215,0.06587601589603924,-0.15521607499999998,0.10444925,FALSE
-Step 2 phylogenetic (snail richness),shellDim_sc,Shell size,0.98287672816225,0.5133555387803066,-0.016261419999999204,1.9848127500000001,FALSE
-Step 2 phylogenetic (snail richness),relativeMass_sc,Relative mass,0.82016504926475,0.6413716715389511,-0.4596021249999998,2.0634502500000003,FALSE
-Step 2 phylogenetic (snail richness),relativeRatio_sc,relativeRatio_sc,0.98472180316975,0.7365842103193151,-0.4933943249999998,2.3554885,FALSE
+Step 2 phylogenetic (snail richness),Intercept,Intercept,-0.07784097594325,0.6230409170313683,-1.3428132499999996,1.1535005000000003,FALSE
+Step 2 phylogenetic (snail richness),bio12_sc,Annual precipitation,0.3080310447889,0.13778815499729846,0.03657045250000006,0.5736681000000001,TRUE
+Step 2 phylogenetic (snail richness),elev_sc,Elevation,-0.13989223442875,0.07354546143922056,-0.280598725,0.006775717500000023,FALSE
+Step 2 phylogenetic (snail richness),snailRichness_sc,Snail richness,-0.288702683747125,0.11144726576830503,-0.50450065,-0.07209787999999992,TRUE
+Step 2 phylogenetic (snail richness),birdRichness_sc,Bird richness,-0.07670242640879,0.07333899291114715,-0.21681137499999995,0.07237359500000005,FALSE
+Step 2 phylogenetic (snail richness),shellDim_sc,Shell size,0.9715484122475,0.5069011689945523,-0.016248357499999658,1.9938767500000003,FALSE
+Step 2 phylogenetic (snail richness),relativeMass_sc,Relative mass,0.8465467731815,0.6371854133165568,-0.42640309999999987,2.08428525,FALSE
+Step 2 phylogenetic (snail richness),relativeRatio_sc,Relative shape (H/W),1.00548146528725,0.7236536539834818,-0.46658209999999983,2.3533415000000004,FALSE
