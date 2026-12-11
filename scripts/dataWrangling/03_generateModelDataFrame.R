@@ -88,8 +88,10 @@ mdf <- mdf %>%
     mutate(Species = word(correctedspeciesname,2,2))
 
 ## also grab richness of birds
-bird_rich <- rast("data/birdSpeciesRichness.tif")
-eBird <- terra::extract(bird_rich, mdf2, touches = TRUE)
+## oahu_richness.tif (methods: https://github.com/sunray1/BirdDistributionMaps).
+bird_rich <- rast("data/oahu_richness.tif")
+mdf2_birdCRS <- terra::project(mdf2, crs(bird_rich))
+eBird <- terra::extract(bird_rich, mdf2_birdCRS, touches = TRUE)
 mdf <- mdf %>% 
     mutate(birdRichness = eBird$richness)
 
@@ -186,4 +188,4 @@ mdf_scaled <- filter(mdf_scaled, correctedspeciesname != "Auriculella armata")
 #Remove crassula observations
 mdf_scaled <- filter(mdf_scaled, correctedspeciesname != "Auriculella crassula")
 
-write.csv(mdf_scaled, file = "data/mdf_scaled_July2026Update.csv")
+write.csv(mdf_scaled, file = "data/mdf_scaled_Dec2026Update.csv")
