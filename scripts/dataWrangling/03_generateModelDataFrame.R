@@ -54,7 +54,13 @@ preds <- preds_df %>%
     rast()
 
 #read in chiral data
-cd <- read.csv("data/Better_Chirality_data-for-mapping_badpoints_removed.csv")
+#read in chiral data
+cd <- read.csv("data/Better_Chirality_data-for-mapping_badpoints_removed.csv") %>% 
+  rename(decimallatitudeUSE  = decimallatitude,
+         decimallongitudeUSE = decimallongitude,
+         coordinateuncertaintyinMetersUSE = coordinateuncertaintyinMeters) %>% 
+  mutate(dex = replace_na(dex, 0),
+         sin = replace_na(sin, 0))
 head(cd)
 sort(unique(cd$correctedspeciesname))
 
