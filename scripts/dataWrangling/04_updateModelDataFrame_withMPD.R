@@ -24,7 +24,7 @@ combined_spatvector <- crop(combined_spatvector, oahu)
 plot(combined_spatvector)
 
 ## read in data for models 
-mdf_scaled <- read.csv("data/mdf_scaled_July2026Update.csv")
+mdf_scaled <- read.csv("data/mdf_scaled_Dec2026Update.csv")
 
 ## wrangle to picante style data
 mdf3 <- mdf_scaled %>% 
@@ -120,5 +120,5 @@ uniqueSites_mdf <- uniqueSites %>%
            )
 
 mdf_scaled3 <- left_join(mdf_scaled2, uniqueSites_mdf)
-write.csv(x = mdf_scaled3, file = "data/mdf_scaled_July2026Update.csv",
+write.csv(x = mdf_scaled3, file = "data/mdf_scaled_Dec2026Update.csv",
           row.names = F)
